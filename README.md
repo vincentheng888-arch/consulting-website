@@ -29,4 +29,4 @@ Every push to `main` will redeploy the site.
 ## Edit the content
 
 Replace the sample text in `index.html`: business name, services, testimonial and contact details.
-To change the accent colour, edit `--accent` in `styles.css`.
+The site uses a dark theme. To change colours, edit the variables at the top of `styles.css`.
